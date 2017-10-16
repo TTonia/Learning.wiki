@@ -23,4 +23,26 @@ min = 8
 
 3 iteration:  
 min = 5
-1st
+1st min = 5  
+2nd min = 5  
+3rd min = 5  
+2  4  5  8  9  7  
+
+4 iteration:  
+min = 8
+1st min = 8
+2nd min = 7    
+2  4  5  7  9  8  
+
+5 iteration
+min = 9
+1st min = 8  
+2  4  5  7  8  9  
+
+## Big O
+* not fast because it needs nested loop, only for small data
+* O(n^2)
+
+## Java Code
+i: 
+  
