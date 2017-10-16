@@ -44,5 +44,6 @@ min = 9
 * O(n^2)
 
 ## Java Code
-i: 
+i: outer loop 是从index 0 到 index length-2所以是for(i = 0; i < .length - 1; i++)
+j: inner loop 是从index i+1 到 index 最后一个就是length - 1所以是for(j = i+1; j < .length; j++)
   
