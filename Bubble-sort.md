@@ -8,19 +8,19 @@
 i: outer loop  
 j: inner loop   
 
-public static void bubbleSort(int[] list){
-    int i, j;
-    for(i = 0; i < list.length; i++){
-        for(j = 0; j < list.length - 1 - i; j++){
-            if(list[j] > list[j + 1]){
-                swapNumbers(j, j+1, list);
+    public static void bubbleSort(int[] list){
+        int i, j;
+        for(i = 0; i < list.length; i++){
+            for(j = 0; j < list.length - 1 - i; j++){
+                if(list[j] > list[j + 1]){
+                    swapNumbers(j, j+1, list);
+                }
             }
         }
     }
-}
 
-public static void swapNumbers(int i, int j, int[] array){
-    int temp = array[i];
-    array[i] = array[j];
-    array[j] = temp;
-}
+    public static void swapNumbers(int i, int j, int[] array){
+        int temp = array[i];
+        array[i] = array[j];
+        array[j] = temp;
+    }
