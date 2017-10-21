@@ -6,14 +6,14 @@
 
 ## Java code 
 
-public static void insertionSort(int[] list){
-    int i, j;
-    for(i = 1; i < list.length; i++){
-        j = i;
-        //while括号里的东西是有顺序的，不如这里如果交换了顺序就会出现java.lang.ArrayIndexOutOfBoundsException: -1
-        while(j > 0 && list[j] < list[j - 1]){
-            swapNumbers(j, j-1, array);
-            j--;
+    public static void insertionSort(int[] list){
+        int i, j;
+        for(i = 1; i < list.length; i++){
+            j = i;
+            //while括号里的东西是有顺序的，不如这里如果交换了顺序就会出现java.lang.ArrayIndexOutOfBoundsException: -1
+            while(j > 0 && list[j] < list[j - 1]){
+                swapNumbers(j, j-1, array);
+                j--;
+            }
         }
     }
-}
